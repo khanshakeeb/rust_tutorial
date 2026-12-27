@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "rust_tutorial"
+name = "ep01-why-rust"
 version = "0.1.0"
