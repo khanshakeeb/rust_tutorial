@@ -7,6 +7,7 @@ Sample code and slides for the Rust series on [Code with Shakeeb](https://www.yo
 | # | Topic | Video | Code | Slides |
 |---|-------|-------|------|--------|
 | 1 | Why Learn Rust? | [Watch](https://youtu.be/MG6bjQD3y0c) | [ep01-why-rust](ep01-why-rust) | [PDF](slides/Code%20With%20Shakeeb%20-%20YT%20V2.pdf) |
+| 2 | Decisions, Loops and Functions | | [ep02-decisions-loops-functions](ep02-decisions-loops-functions) | |
 
 ## Run the code
 
@@ -19,3 +20,17 @@ cargo run -p ep01-why-rust
 ```
 
 Each episode has its own folder. To run a different one, replace `ep01-why-rust` with that folder's name.
+
+### Run other files
+
+`cargo run -p ep01-why-rust` runs `src/main.rs` by default. Extra files, such as exercise solutions, are in the episode's `examples` folder. Run them with `--example` and the file name without `.rs`:
+
+```sh
+cargo run -p ep01-why-rust --example exercise
+```
+
+This runs `ep01-why-rust/examples/exercise.rs`. To list all the examples in an episode, leave out the name. Cargo shows an error, with the available examples below it:
+
+```sh
+cargo run -p ep01-why-rust --example
+```

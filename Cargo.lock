@@ -5,3 +5,7 @@ version = 4
 [[package]]
 name = "ep01-why-rust"
 version = "0.1.0"
+
+[[package]]
+name = "ep02-decisions-loops-functions"
+version = "0.1.0"
