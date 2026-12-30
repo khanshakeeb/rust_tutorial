@@ -9,3 +9,7 @@ version = "0.1.0"
 [[package]]
 name = "ep02-decisions-loops-functions"
 version = "0.1.0"
+
+[[package]]
+name = "ep03-ownership"
+version = "0.1.0"

@@ -8,6 +8,7 @@ Sample code and slides for the Rust series on [Code with Shakeeb](https://www.yo
 |---|-------|-------|------|--------|
 | 1 | Why Learn Rust? | [Watch](https://youtu.be/MG6bjQD3y0c) | [ep01-why-rust](ep01-why-rust) | [PDF](slides/Code%20With%20Shakeeb%20-%20YT%20V2.pdf) |
 | 2 | Decisions, Loops and Functions | | [ep02-decisions-loops-functions](ep02-decisions-loops-functions) | [PDF](slides/ep02-decisions-loops-functions.pdf) |
+| 3 | Ownership | | [ep03-ownership](ep03-ownership) | |
 
 ## Run the code
 
